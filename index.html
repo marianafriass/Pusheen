@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pusheen Version</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <img src="font1.png" alt="Título" class="titulo-imagen">
+        <div class="main-image-container">
+            <img id="personaje" src="default.png" alt="Pusheen">
+        </div>
+        <div class="buttons-container">
+            <button class="character-button" onclick="cambiarPusheen('unicorn')">Unicornio</button>
+            <button class="character-button" onclick="cambiarPusheen('chef')">Chef</button>
+            <button class="character-button" onclick="cambiarPusheen('detective')">Detective</button>
+            <button class="character-button" onclick="cambiarPusheen('gamer')">Gamer</button>
+        </div>
+        <button onclick="cambiarPusheen('default')" class="main-page-button">Volver a Inicio</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

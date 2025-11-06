@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.5s ease;
+    background-color: #FFE2E2;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+.titulo-imagen {
+    max-width: 300px;
+    width: 90%;
+    height: auto;
+    margin: 30px 0;
+}
+.main-image-container {
+    margin: 20px 0;
+    padding: 20px;
+}
+#personaje {
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+}
+.buttons-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+.character-button {
+    padding: 12px 25px;
+    background-color: #fff;
+    border: 2px solid #ff9ecd;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #ff9ecd;
+    cursor: pointer;
+}
+.main-page-button {
+    margin-top: 30px;
+    padding: 15px 30px;
+    background-color: #ff9ecd;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
